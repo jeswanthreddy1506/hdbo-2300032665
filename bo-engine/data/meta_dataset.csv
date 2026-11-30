@@ -89,71 +89,85 @@ dataset-materials-bandgap-sweep-30d,Ackley Function,30,30,0,0,1.0,125.478,25,0.8
 dataset-materials-bandgap-sweep-30d,Ackley Function,30,30,0,0,1.0,125.478,25,0.8333,False,high,saasbo,20.29537588746156,5.432795524597168,25,4,False
 dataset-materials-bandgap-sweep-30d,Ackley Function,30,30,0,0,1.0,125.478,25,0.8333,False,high,hebo,20.85145184443038,0.532153844833374,25,5,False
 dataset-airfoil-aerodynamic-noise-5d,Ackley Function,5,5,0,0,1.0,20.913,25,5.0,False,low,baxus,9.965748784509271,0.6662378311157227,25,1,True
-dataset-airfoil-aerodynamic-noise-5d,Ackley Function,5,5,0,0,1.0,20.913,25,5.0,False,low,optuna,15.1572984556314,0.14893388748168945,25,2,False
-dataset-airfoil-aerodynamic-noise-5d,Ackley Function,5,5,0,0,1.0,20.913,25,5.0,False,low,vanilla-bo,16.019423449494784,1.1291022300720215,25,3,False
-dataset-airfoil-aerodynamic-noise-5d,Ackley Function,5,5,0,0,1.0,20.913,25,5.0,False,low,hebo,18.328440805968157,2.288081645965576,25,4,False
+dataset-airfoil-aerodynamic-noise-5d,Ackley Function,5,5,0,0,1.0,20.913,25,5.0,False,low,optuna,15.1572984556314,0.1489338874816894,25,2,False
+dataset-airfoil-aerodynamic-noise-5d,Ackley Function,5,5,0,0,1.0,20.913,25,5.0,False,low,vanilla-bo,16.019423449494784,1.1291022300720217,25,3,False
+dataset-airfoil-aerodynamic-noise-5d,Ackley Function,5,5,0,0,1.0,20.913,25,5.0,False,low,hebo,18.32844080596816,2.288081645965576,25,4,False
 dataset-airfoil-aerodynamic-noise-5d,Ackley Function,5,5,0,0,1.0,20.913,25,5.0,False,low,saasbo,19.84317834820784,1.589536190032959,25,5,False
 dataset-airfoil-aerodynamic-noise-5d,Ackley Function,5,5,0,0,1.0,20.913,25,5.0,False,low,turbo,20.395189529298744,2.2956082820892334,25,6,False
-test-dataset,dataset-test-dataset,3,3,0,0,1.0,-0.3161,10,3.3333,False,low,turbo,0.0006918369827955684,0.13846969604492188,10,1,True
-test-dataset,dataset-test-dataset,3,3,0,0,1.0,-0.3161,10,3.3333,False,low,hebo,0.008702221875735383,0.2461237907409668,10,2,False
-test-dataset,dataset-test-dataset,3,3,0,0,1.0,-0.3161,10,3.3333,False,low,vanilla-bo,0.010633791085804867,0.2952091693878174,10,3,False
-test-problem,dataset-test-problem,5,5,0,0,1.0,-0.1375,100,20.0,False,low,turbo,-0.20372150006854062,0.41492366790771484,20,1,True
-test-problem,dataset-test-problem,5,5,0,0,1.0,-0.1375,100,20.0,False,low,hebo,-0.13759227857167589,0.30379343032836914,20,2,False
-test-problem,dataset-test-problem,5,5,0,0,1.0,-0.1375,100,20.0,False,low,vanilla-bo,-0.12046904856782914,0.3731119632720947,20,3,False
-sphere_2d,Sphere Function (2D),2,2,0,0,1.0,4.6526,15,7.5,False,low,turbo,3.8589361090042435e-05,0.20764756202697754,15,1,True
-sphere_2d,Sphere Function (2D),2,2,0,0,1.0,4.6526,15,7.5,False,low,baxus,0.001370517601416181,0.2083590030670166,15,2,False
-sphere_2d,Sphere Function (2D),2,2,0,0,1.0,4.6526,15,7.5,False,low,vanilla-bo,0.006901688320840976,0.4879474639892578,15,3,False
-sphere_2d,Sphere Function (2D),2,2,0,0,1.0,4.6526,15,7.5,False,low,saasbo,0.011660919370566273,0.23915719985961914,15,4,False
-sphere_2d,Sphere Function (2D),2,2,0,0,1.0,4.6526,15,7.5,False,low,hebo,0.03974288788735912,0.3844475746154785,15,5,False
-sphere_2d,Sphere Function (2D),2,2,0,0,1.0,4.6526,15,7.5,False,low,random-search,0.12347468029133458,0.00024509429931640625,15,6,False
-sphere_2d,Sphere Function (2D),2,2,0,0,1.0,4.6526,15,7.5,False,low,optuna,0.9789618522374198,0.021086454391479492,15,7,False
-ackley_4d,Ackley Function (4D),4,4,0,0,1.0,16.7304,15,3.75,False,low,turbo,13.063631743952477,0.41697096824645996,15,1,True
-ackley_4d,Ackley Function (4D),4,4,0,0,1.0,16.7304,15,3.75,False,low,optuna,15.414464974276042,0.018877744674682617,15,2,False
+test-dataset,dataset-test-dataset,3,3,0,0,1.0,-0.3161,10,3.3333,False,low,turbo,0.0006918369827955,0.1384696960449218,10,1,True
+test-dataset,dataset-test-dataset,3,3,0,0,1.0,-0.3161,10,3.3333,False,low,hebo,0.0087022218757353,0.2461237907409668,10,2,False
+test-dataset,dataset-test-dataset,3,3,0,0,1.0,-0.3161,10,3.3333,False,low,vanilla-bo,0.0106337910858048,0.2952091693878174,10,3,False
+test-problem,dataset-test-problem,5,5,0,0,1.0,-0.1375,100,20.0,False,low,turbo,-0.2037215000685406,0.4149236679077148,20,1,True
+test-problem,dataset-test-problem,5,5,0,0,1.0,-0.1375,100,20.0,False,low,hebo,-0.1375922785716758,0.3037934303283691,20,2,False
+test-problem,dataset-test-problem,5,5,0,0,1.0,-0.1375,100,20.0,False,low,vanilla-bo,-0.1204690485678291,0.3731119632720947,20,3,False
+sphere_2d,Sphere Function (2D),2,2,0,0,1.0,4.6526,15,7.5,False,low,turbo,3.858936109004244e-05,0.2076475620269775,15,1,True
+sphere_2d,Sphere Function (2D),2,2,0,0,1.0,4.6526,15,7.5,False,low,baxus,0.0013705176014161,0.2083590030670166,15,2,False
+sphere_2d,Sphere Function (2D),2,2,0,0,1.0,4.6526,15,7.5,False,low,vanilla-bo,0.0069016883208409,0.4879474639892578,15,3,False
+sphere_2d,Sphere Function (2D),2,2,0,0,1.0,4.6526,15,7.5,False,low,saasbo,0.0116609193705662,0.2391571998596191,15,4,False
+sphere_2d,Sphere Function (2D),2,2,0,0,1.0,4.6526,15,7.5,False,low,hebo,0.0397428878873591,0.3844475746154785,15,5,False
+sphere_2d,Sphere Function (2D),2,2,0,0,1.0,4.6526,15,7.5,False,low,random-search,0.1234746802913345,0.0002450942993164,15,6,False
+sphere_2d,Sphere Function (2D),2,2,0,0,1.0,4.6526,15,7.5,False,low,optuna,0.9789618522374198,0.0210864543914794,15,7,False
+ackley_4d,Ackley Function (4D),4,4,0,0,1.0,16.7304,15,3.75,False,low,turbo,13.063631743952476,0.4169709682464599,15,1,True
+ackley_4d,Ackley Function (4D),4,4,0,0,1.0,16.7304,15,3.75,False,low,optuna,15.414464974276042,0.0188777446746826,15,2,False
 ackley_4d,Ackley Function (4D),4,4,0,0,1.0,16.7304,15,3.75,False,low,saasbo,16.20353249769877,0.4861183166503906,15,3,False
 ackley_4d,Ackley Function (4D),4,4,0,0,1.0,16.7304,15,3.75,False,low,hebo,19.63400668798114,0.5194556713104248,15,4,False
-ackley_4d,Ackley Function (4D),4,4,0,0,1.0,16.7304,15,3.75,False,low,baxus,19.65010797542863,0.12027335166931152,15,5,False
+ackley_4d,Ackley Function (4D),4,4,0,0,1.0,16.7304,15,3.75,False,low,baxus,19.65010797542863,0.1202733516693115,15,5,False
 ackley_4d,Ackley Function (4D),4,4,0,0,1.0,16.7304,15,3.75,False,low,vanilla-bo,19.66344508379727,0.2318563461303711,15,6,False
-ackley_4d,Ackley Function (4D),4,4,0,0,1.0,16.7304,15,3.75,False,low,random-search,19.692236056310865,0.0003261566162109375,15,7,False
-rosenbrock_6d,Rosenbrock Function (6D),6,6,0,0,1.0,16.2483,15,2.5,False,medium,random-search,833.435669408888,0.0006225109100341797,15,1,True
-rosenbrock_6d,Rosenbrock Function (6D),6,6,0,0,1.0,16.2483,15,2.5,False,medium,optuna,7188.028253903491,0.018622159957885742,15,2,False
+ackley_4d,Ackley Function (4D),4,4,0,0,1.0,16.7304,15,3.75,False,low,random-search,19.692236056310865,0.0003261566162109,15,7,False
+rosenbrock_6d,Rosenbrock Function (6D),6,6,0,0,1.0,16.2483,15,2.5,False,medium,random-search,833.435669408888,0.0006225109100341,15,1,True
+rosenbrock_6d,Rosenbrock Function (6D),6,6,0,0,1.0,16.2483,15,2.5,False,medium,optuna,7188.028253903491,0.0186221599578857,15,2,False
 rosenbrock_6d,Rosenbrock Function (6D),6,6,0,0,1.0,16.2483,15,2.5,False,medium,turbo,18314.627151406185,0.4800419807434082,15,3,False
-rosenbrock_6d,Rosenbrock Function (6D),6,6,0,0,1.0,16.2483,15,2.5,False,medium,baxus,33598.15077021217,0.28003621101379395,15,4,False
+rosenbrock_6d,Rosenbrock Function (6D),6,6,0,0,1.0,16.2483,15,2.5,False,medium,baxus,33598.15077021217,0.2800362110137939,15,4,False
 rosenbrock_6d,Rosenbrock Function (6D),6,6,0,0,1.0,16.2483,15,2.5,False,medium,saasbo,80530.23439585873,0.5515968799591064,15,5,False
 rosenbrock_6d,Rosenbrock Function (6D),6,6,0,0,1.0,16.2483,15,2.5,False,medium,hebo,97304.60958798626,0.6347715854644775,15,6,False
 rosenbrock_6d,Rosenbrock Function (6D),6,6,0,0,1.0,16.2483,15,2.5,False,medium,vanilla-bo,164618.44977483677,0.91819167137146,15,7,False
 rastrigin_10d,Rastrigin Function (10D),10,10,0,0,1.0,23.263,15,1.5,False,medium,baxus,19.01220117884651,0.3566863536834717,15,1,True
 rastrigin_10d,Rastrigin Function (10D),10,10,0,0,1.0,23.263,15,1.5,False,medium,turbo,106.9601201477942,0.6175549030303955,15,2,False
-rastrigin_10d,Rastrigin Function (10D),10,10,0,0,1.0,23.263,15,1.5,False,medium,optuna,126.33719995904104,0.025002241134643555,15,3,False
-rastrigin_10d,Rastrigin Function (10D),10,10,0,0,1.0,23.263,15,1.5,False,medium,vanilla-bo,127.48538673767409,0.8831830024719238,15,4,False
+rastrigin_10d,Rastrigin Function (10D),10,10,0,0,1.0,23.263,15,1.5,False,medium,optuna,126.33719995904104,0.0250022411346435,15,3,False
+rastrigin_10d,Rastrigin Function (10D),10,10,0,0,1.0,23.263,15,1.5,False,medium,vanilla-bo,127.48538673767408,0.8831830024719238,15,4,False
 rastrigin_10d,Rastrigin Function (10D),10,10,0,0,1.0,23.263,15,1.5,False,medium,hebo,136.89401854052636,0.6834523677825928,15,5,False
 rastrigin_10d,Rastrigin Function (10D),10,10,0,0,1.0,23.263,15,1.5,False,medium,saasbo,137.98625261857757,1.56978440284729,15,6,False
-rastrigin_10d,Rastrigin Function (10D),10,10,0,0,1.0,23.263,15,1.5,False,medium,random-search,150.26717479702313,0.0002396106719970703,15,7,False
-ackley_20d,Ackley Function (20D),20,20,0,0,1.0,83.652,15,0.75,False,medium,baxus,16.221326980849625,0.13074755668640137,15,1,True
-ackley_20d,Ackley Function (20D),20,20,0,0,1.0,83.652,15,0.75,False,medium,turbo,19.93395980494003,0.05408000946044922,15,2,False
+rastrigin_10d,Rastrigin Function (10D),10,10,0,0,1.0,23.263,15,1.5,False,medium,random-search,150.26717479702313,0.000239610671997,15,7,False
+ackley_20d,Ackley Function (20D),20,20,0,0,1.0,83.652,15,0.75,False,medium,baxus,16.221326980849625,0.1307475566864013,15,1,True
+ackley_20d,Ackley Function (20D),20,20,0,0,1.0,83.652,15,0.75,False,medium,turbo,19.93395980494003,0.0540800094604492,15,2,False
 ackley_20d,Ackley Function (20D),20,20,0,0,1.0,83.652,15,0.75,False,medium,saasbo,19.946751558318173,1.1981852054595947,15,3,False
-ackley_20d,Ackley Function (20D),20,20,0,0,1.0,83.652,15,0.75,False,medium,random-search,20.715387750367558,0.0003974437713623047,15,4,False
-ackley_20d,Ackley Function (20D),20,20,0,0,1.0,83.652,15,0.75,False,medium,optuna,20.771864941258915,0.03461146354675293,15,5,False
-ackley_20d,Ackley Function (20D),20,20,0,0,1.0,83.652,15,0.75,False,medium,hebo,20.87575209819889,0.06757521629333496,15,6,False
+ackley_20d,Ackley Function (20D),20,20,0,0,1.0,83.652,15,0.75,False,medium,random-search,20.71538775036756,0.0003974437713623,15,4,False
+ackley_20d,Ackley Function (20D),20,20,0,0,1.0,83.652,15,0.75,False,medium,optuna,20.771864941258915,0.0346114635467529,15,5,False
+ackley_20d,Ackley Function (20D),20,20,0,0,1.0,83.652,15,0.75,False,medium,hebo,20.87575209819889,0.0675752162933349,15,6,False
 ackley_20d,Ackley Function (20D),20,20,0,0,1.0,83.652,15,0.75,False,medium,vanilla-bo,21.01553095937521,0.2577688694000244,15,7,False
 levy_30d,Levy Function (30D),30,30,0,0,1.0,89.872,15,0.5,False,high,baxus,47.43852359821569,0.3066883087158203,15,1,True
-levy_30d,Levy Function (30D),30,30,0,0,1.0,89.872,15,0.5,False,high,turbo,205.28854786221302,0.07058119773864746,15,2,False
+levy_30d,Levy Function (30D),30,30,0,0,1.0,89.872,15,0.5,False,high,turbo,205.28854786221305,0.0705811977386474,15,2,False
 levy_30d,Levy Function (30D),30,30,0,0,1.0,89.872,15,0.5,False,high,vanilla-bo,215.82575166553093,0.2528076171875,15,3,False
-levy_30d,Levy Function (30D),30,30,0,0,1.0,89.872,15,0.5,False,high,optuna,221.94131435527493,0.052297115325927734,15,4,False
-levy_30d,Levy Function (30D),30,30,0,0,1.0,89.872,15,0.5,False,high,saasbo,245.28741263386436,1.9838225841522217,15,5,False
-levy_30d,Levy Function (30D),30,30,0,0,1.0,89.872,15,0.5,False,high,random-search,256.2154651551479,0.0004391670227050781,15,6,False
-levy_30d,Levy Function (30D),30,30,0,0,1.0,89.872,15,0.5,False,high,hebo,259.5960277120438,0.08337664604187012,15,7,False
+levy_30d,Levy Function (30D),30,30,0,0,1.0,89.872,15,0.5,False,high,optuna,221.94131435527493,0.0522971153259277,15,4,False
+levy_30d,Levy Function (30D),30,30,0,0,1.0,89.872,15,0.5,False,high,saasbo,245.2874126338644,1.9838225841522217,15,5,False
+levy_30d,Levy Function (30D),30,30,0,0,1.0,89.872,15,0.5,False,high,random-search,256.2154651551479,0.000439167022705,15,6,False
+levy_30d,Levy Function (30D),30,30,0,0,1.0,89.872,15,0.5,False,high,hebo,259.5960277120438,0.0833766460418701,15,7,False
 ackley_50d,Ackley Function (50D),50,50,0,0,1.0,209.13,15,0.3,False,high,baxus,15.825702047299822,0.2043471336364746,15,1,True
-ackley_50d,Ackley Function (50D),50,50,0,0,1.0,209.13,15,0.3,False,high,optuna,20.685777481917576,0.11140298843383789,15,2,False
+ackley_50d,Ackley Function (50D),50,50,0,0,1.0,209.13,15,0.3,False,high,optuna,20.685777481917576,0.1114029884338378,15,2,False
 ackley_50d,Ackley Function (50D),50,50,0,0,1.0,209.13,15,0.3,False,high,saasbo,20.796955582039867,1.9789283275604248,15,3,False
-ackley_50d,Ackley Function (50D),50,50,0,0,1.0,209.13,15,0.3,False,high,turbo,20.871133693195365,0.14325761795043945,15,4,False
+ackley_50d,Ackley Function (50D),50,50,0,0,1.0,209.13,15,0.3,False,high,turbo,20.871133693195365,0.1432576179504394,15,4,False
 ackley_50d,Ackley Function (50D),50,50,0,0,1.0,209.13,15,0.3,False,high,vanilla-bo,20.919302329968424,0.2351844310760498,15,5,False
-ackley_50d,Ackley Function (50D),50,50,0,0,1.0,209.13,15,0.3,False,high,hebo,20.94449550455673,0.09886479377746582,15,6,False
-ackley_50d,Ackley Function (50D),50,50,0,0,1.0,209.13,15,0.3,False,high,random-search,20.96996419548738,0.0011224746704101562,15,7,False
+ackley_50d,Ackley Function (50D),50,50,0,0,1.0,209.13,15,0.3,False,high,hebo,20.94449550455673,0.0988647937774658,15,6,False
+ackley_50d,Ackley Function (50D),50,50,0,0,1.0,209.13,15,0.3,False,high,random-search,20.96996419548738,0.0011224746704101,15,7,False
 rosenbrock_80d,Rosenbrock Function (80D),80,80,0,0,1.0,216.644,15,0.1875,False,high,baxus,2907.387234811869,0.2041325569152832,15,1,True
-rosenbrock_80d,Rosenbrock Function (80D),80,80,0,0,1.0,216.644,15,0.1875,False,high,optuna,4867622.782109253,0.19974875450134277,15,2,False
+rosenbrock_80d,Rosenbrock Function (80D),80,80,0,0,1.0,216.644,15,0.1875,False,high,optuna,4867622.782109253,0.1997487545013427,15,2,False
 rosenbrock_80d,Rosenbrock Function (80D),80,80,0,0,1.0,216.644,15,0.1875,False,high,saasbo,5079489.317896865,3.5395736694335938,15,3,False
 rosenbrock_80d,Rosenbrock Function (80D),80,80,0,0,1.0,216.644,15,0.1875,False,high,turbo,5835140.936756292,1.8845641613006592,15,4,False
-rosenbrock_80d,Rosenbrock Function (80D),80,80,0,0,1.0,216.644,15,0.1875,False,high,hebo,6996259.488853407,0.12790513038635254,15,5,False
-rosenbrock_80d,Rosenbrock Function (80D),80,80,0,0,1.0,216.644,15,0.1875,False,high,random-search,7748148.219080255,0.0009024143218994141,15,6,False
+rosenbrock_80d,Rosenbrock Function (80D),80,80,0,0,1.0,216.644,15,0.1875,False,high,hebo,6996259.488853407,0.1279051303863525,15,5,False
+rosenbrock_80d,Rosenbrock Function (80D),80,80,0,0,1.0,216.644,15,0.1875,False,high,random-search,7748148.219080255,0.0009024143218994,15,6,False
 rosenbrock_80d,Rosenbrock Function (80D),80,80,0,0,1.0,216.644,15,0.1875,False,high,vanilla-bo,7763609.514635903,0.5740256309509277,15,7,False
 exp-3,Ackley Function,10,10,0,0,1.0,41.826,50,5.0,False,medium,turbo,20.006811151865485,40.64046311378479,50,1,True
+ackley-problem,Ackley Function,10,10,0,0,1.0,41.826,25,2.5,False,medium,baxus,2.811194019736178,0.7167561054229736,25,1,True
+ackley-problem,Ackley Function,10,10,0,0,1.0,41.826,25,2.5,False,medium,turbo,19.55088623365147,0.2279717922210693,25,2,False
+ackley-problem,Ackley Function,10,10,0,0,1.0,41.826,25,2.5,False,medium,optuna,19.821705154521,0.1592817306518554,25,3,False
+ackley-problem,Ackley Function,10,10,0,0,1.0,41.826,25,2.5,False,medium,vanilla-bo,20.210170046798726,0.8727262020111084,25,4,False
+ackley-problem,Ackley Function,10,10,0,0,1.0,41.826,25,2.5,False,medium,hebo,20.35473654883188,0.3228905200958252,25,5,False
+ackley-problem,Ackley Function,10,10,0,0,1.0,41.826,25,2.5,False,medium,random-search,20.37497794106351,0.0028419494628906,25,6,False
+ackley-problem,Ackley Function,10,10,0,0,1.0,41.826,25,2.5,False,medium,saasbo,20.53788659050917,1.6207547187805176,25,7,False
+ackley-problem,Ackley Function,10,10,0,0,1.0,41.826,25,2.5,False,medium,baxus,17.98237547870079,0.4010324478149414,25,1,True
+ackley-problem,Ackley Function,10,10,0,0,1.0,41.826,25,2.5,False,medium,vanilla-bo,19.24057703850466,0.9573695659637451,25,2,False
+ackley-problem,Ackley Function,10,10,0,0,1.0,41.826,25,2.5,False,medium,turbo,19.759261286178113,0.2554025650024414,25,3,False
+ackley-problem,Ackley Function,10,10,0,0,1.0,41.826,25,2.5,False,medium,optuna,19.821705154521002,0.14896035194396973,25,4,False
+ackley-problem,Ackley Function,10,10,0,0,1.0,41.826,25,2.5,False,medium,random-search,20.290483998497084,0.0008907318115234375,25,5,False
+ackley-problem,Ackley Function,10,10,0,0,1.0,41.826,25,2.5,False,medium,hebo,20.41001659126117,0.31407833099365234,25,6,False
+ackley-problem,Ackley Function,10,10,0,0,1.0,41.826,25,2.5,False,medium,saasbo,20.477667353952906,1.5012669563293457,25,7,False
